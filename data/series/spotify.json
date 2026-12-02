@@ -5,7 +5,7 @@
   "unit": "plays / followers / monthly listeners",
   "collectionPlan": "Daily Kworb page parse via GitHub Action (robots.txt allows). Figures are third-party public stream figures, NOT Spotify Web API output (the Spotify Web API does not publish stream totals).",
   "kworbUpdatedAt": "2026/11/30",
-  "lastCollection": "2026-12-01T17:27:04.548Z",
+  "lastCollection": "2026-12-02T22:47:05.147Z",
   "lastReadingDay": "2026-11-30"
  },
  "artist": {
