@@ -1,12 +1,12 @@
 {
- "day": "2026-12-05",
- "at": "2026-12-05T09:08:56.330Z",
+ "day": "2026-12-06",
+ "at": "2026-12-06T08:55:45.596Z",
  "results": {
   "kworb": {
    "tracks": 43,
    "readingDay": "2026-12-04",
-   "changed": 42,
-   "alreadySame": 0,
+   "changed": 0,
+   "alreadySame": 42,
    "conflicts": 0
   },
   "youtube": {
