@@ -4,9 +4,9 @@
   "description": "Cumulative daily play-count snapshots per track (Kworb public page, dated) plus artist followers/listeners observations.",
   "unit": "plays / followers / monthly listeners",
   "collectionPlan": "Daily Kworb page parse via GitHub Action (robots.txt allows). Figures are third-party public stream figures, NOT Spotify Web API output (the Spotify Web API does not publish stream totals).",
-  "kworbUpdatedAt": "2026/12/10",
-  "lastCollection": "2026-12-12T15:38:25.225Z",
-  "lastReadingDay": "2026-12-10"
+  "kworbUpdatedAt": "2026/12/12",
+  "lastCollection": "2026-12-13T14:29:20.156Z",
+  "lastReadingDay": "2026-12-12"
  },
  "artist": {
   "id": "1SIocsqdEefUTE6XKGUiVS",
@@ -154,6 +154,14 @@
     "method": "public-page-parse",
     "daily": 229306,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 443930518,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 233005,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "DRIP|180845": {
@@ -281,6 +289,14 @@
     "method": "public-page-parse",
     "daily": 352537,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 335019485,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 344002,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BATTER UP|188179": {
@@ -416,6 +432,14 @@
     "method": "public-page-parse",
     "daily": 161477,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 246127101,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 140785,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "LIKE THAT|168358": {
@@ -543,6 +567,14 @@
     "method": "public-page-parse",
     "daily": 135002,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 233384981,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 129960,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "WE GO UP|186973": {
@@ -670,6 +702,14 @@
     "method": "public-page-parse",
     "daily": 216437,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 131078266,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 199165,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "PSYCHO|195409": {
@@ -797,6 +837,14 @@
     "method": "public-page-parse",
     "daily": 183981,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 120627102,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 192736,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BILLIONAIRE|157179": {
@@ -924,6 +972,14 @@
     "method": "public-page-parse",
     "daily": 95838,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 102063745,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 96552,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "CHOOM|178880": {
@@ -1051,6 +1107,14 @@
     "method": "public-page-parse",
     "daily": 350972,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 107579769,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 342996,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "CLIK CLAK|169073": {
@@ -1178,6 +1242,14 @@
     "method": "public-page-parse",
     "daily": 85138,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 94605948,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 78543,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "HOT SAUCE|147807": {
@@ -1313,6 +1385,14 @@
     "method": "public-page-parse",
     "daily": 102202,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 87917386,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 103472,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "DREAM|183362": {
@@ -1440,6 +1520,14 @@
     "method": "public-page-parse",
     "daily": 80786,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 72566375,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 75756,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Stuck In The Middle|246236": {
@@ -1567,6 +1655,14 @@
     "method": "public-page-parse",
     "daily": 42107,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 63898587,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 38367,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Love In My Heart|192186": {
@@ -1694,6 +1790,14 @@
     "method": "public-page-parse",
     "daily": 71731,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 57149306,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 65050,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "SUGAR HONEY ICE TEA|178032": {
@@ -1821,6 +1925,14 @@
     "method": "public-page-parse",
     "daily": 208047,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 55729267,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 201516,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "SUPA DUPA LUV|172573": {
@@ -1948,6 +2060,14 @@
     "method": "public-page-parse",
     "daily": 58851,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 41891759,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 56867,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "MONSTERS (Intro)|44495": {
@@ -2075,6 +2195,14 @@
     "method": "public-page-parse",
     "daily": 33570,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 39338750,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 32431,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Woke Up In Tokyo (RUKA & ASA)|143535": {
@@ -2202,6 +2330,14 @@
     "method": "public-page-parse",
     "daily": 31118,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 35042402,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 30148,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Love, Maybe|187895": {
@@ -2329,6 +2465,14 @@
     "method": "public-page-parse",
     "daily": 27345,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 33614111,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 24970,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BATTER UP (7 ver.)|188881": {
@@ -2456,6 +2600,14 @@
     "method": "public-page-parse",
     "daily": 23502,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 31790313,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 21350,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "MOON|166040": {
@@ -2583,6 +2735,14 @@
     "method": "public-page-parse",
     "daily": 132624,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 36463396,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 129251,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "I LIKE IT|206586": {
@@ -2710,6 +2870,14 @@
     "method": "public-page-parse",
     "daily": 92948,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 29489751,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 90438,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Ghost|182104": {
@@ -2837,6 +3005,14 @@
     "method": "public-page-parse",
     "daily": 36813,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 26828659,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 36252,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Stuck In The Middle (Remix)|199618": {
@@ -2964,6 +3140,14 @@
     "method": "public-page-parse",
     "daily": 13014,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 24723736,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 12600,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "WILD|177320": {
@@ -3091,6 +3275,14 @@
     "method": "public-page-parse",
     "daily": 43757,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 23693960,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 42262,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Stuck In The Middle (7 ver.)|246668": {
@@ -3218,6 +3410,14 @@
     "method": "public-page-parse",
     "daily": 14902,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 22428078,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 14786,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BATTER UP (Remix) - Bonus Track|226938": {
@@ -3345,6 +3545,14 @@
     "method": "public-page-parse",
     "daily": 14452,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 15008273,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 15740,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "LOCKED IN|181813": {
@@ -3472,6 +3680,14 @@
     "method": "public-page-parse",
     "daily": 44070,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 15775409,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 43606,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BATTER UP -JP Ver.|188796": {
@@ -3599,6 +3815,14 @@
     "method": "public-page-parse",
     "daily": 22109,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 12423704,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 21596,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "DESERVE|189986": {
@@ -3719,6 +3943,14 @@
     "method": "public-page-parse",
     "daily": 318417,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 25200687,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 299480,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "DRIP (Remix) - Live Version|197426": {
@@ -3846,6 +4078,14 @@
     "method": "public-page-parse",
     "daily": 5038,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 2865314,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 4834,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "CLAP YOUR HANDS ～ Go Away (2NE1 Cover) - Live Version|333186": {
@@ -3973,6 +4213,14 @@
     "method": "public-page-parse",
     "daily": 8730,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 2628096,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 8851,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BATTER UP - Live Version|230760": {
@@ -4100,6 +4348,14 @@
     "method": "public-page-parse",
     "daily": 5022,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 2299943,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 4663,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "SHEESH - Live Version|173960": {
@@ -4227,6 +4483,14 @@
     "method": "public-page-parse",
     "daily": 4449,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 2132501,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 4646,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "CLIK CLAK - Live Version|168613": {
@@ -4354,6 +4618,14 @@
     "method": "public-page-parse",
     "daily": 3579,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 2035737,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3762,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "LIKE THAT - Live Version|172520": {
@@ -4481,6 +4753,14 @@
     "method": "public-page-parse",
     "daily": 3868,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1945222,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3530,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "BILLIONAIRE - Live Version|159480": {
@@ -4608,6 +4888,14 @@
     "method": "public-page-parse",
     "daily": 3415,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1723140,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3639,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Really Like You - Live Version|202080": {
@@ -4735,6 +5023,14 @@
     "method": "public-page-parse",
     "daily": 3379,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1672964,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3510,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Love In My Heart - Live Version|229133": {
@@ -4862,6 +5158,14 @@
     "method": "public-page-parse",
     "daily": 4696,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1658447,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 4431,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "FOREVER - Live Version|213826": {
@@ -4989,6 +5293,14 @@
     "method": "public-page-parse",
     "daily": 3270,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1587840,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3283,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "DREAM - Live Version|223973": {
@@ -5116,6 +5428,14 @@
     "method": "public-page-parse",
     "daily": 3828,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1609846,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3788,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Woke Up In Tokyo (RUKA & ASA) - Live Version|147066": {
@@ -5243,6 +5563,14 @@
     "method": "public-page-parse",
     "daily": 2700,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1443029,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 3409,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   },
   "Love, Maybe - Live Version|198826": {
@@ -5370,6 +5698,14 @@
     "method": "public-page-parse",
     "daily": 2434,
     "note": "Kworb public page (third-party public stream figures), page dated 2026-12-10."
+   },
+   "2026-12-12": {
+    "v": 1301033,
+    "estimated": false,
+    "source": "https://kworb.net/spotify/artist/1SIocsqdEefUTE6XKGUiVS_songs.html",
+    "method": "public-page-parse",
+    "daily": 2475,
+    "note": "Kworb public page (third-party public stream figures), page dated 2026-12-12."
    }
   }
  }
